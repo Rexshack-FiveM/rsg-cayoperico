@@ -24,7 +24,7 @@ Every frame the radar is set to the island's fake interior (`Config.Radar.interi
 ## Known limitations
 - Untested in game and on FiveM Enhanced.
 - Other resources that load the Cayo Perico IPLs, switch the island or set the radar interior will conflict. Searched in rsg-framework-fivem: none does.
-- `bob74_ipl` is in the txAdminRecipe; if it also loads Cayo Perico IPLs, requesting the same IPLs twice is harmless but check for a clash in game.
+- `rsg-ipl` (ex bob74_ipl) only requests the Cayo mansion IPL and the nightclub and submarine interiors, so it does not clash with this resource; check in game.
 
 ## Support
 - https://buymeacoffee.com/rexshack
